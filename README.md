@@ -1,12 +1,10 @@
-# One Line, No Mercy: Roast Your Codebase
+# makoyo-roast-codebase
 
-[![make.fun bounty](https://make.fun/bounty/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2/badge)](https://make.fun/bounty/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2)
+[![make.fun · u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2](https://make.fun/badge/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2.svg)](https://make.fun/bounty/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2)
+[![rank](https://make.fun/badge/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2/kijanginova88/makoyo-roast-codebase/rank.svg)](https://make.fun/bounty/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2)
+[![reward](https://make.fun/badge/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2/kijanginova88/makoyo-roast-codebase/reward.svg)](https://make.fun/bounty/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2)
 
-> Your whole CLI is one 18 MB JavaScript file, so at 2am 'just read the code' means scrolling a single file until your scroll wheel files for overtime.
-
-## What this is
-
-A one-line roast of a codebase, delivered as a tiny Node.js program. `main.ts` uses only the Node standard library — no dependencies and no build step — and writes the roast above to `/output/entry.txt`.
+One sharp line roasting a codebase: the make.fun kit CLI itself — one 18 MB JavaScript file. "Your whole CLI is one 18 MB JavaScript file, so at 2am 'just read the code' means scrolling a single file until your scroll wheel files for overtime."
 
 ## Run it
 
@@ -14,18 +12,6 @@ A one-line roast of a codebase, delivered as a tiny Node.js program. `main.ts` u
 node main.ts
 ```
 
-Then read `/output/entry.txt` for the full roast.
+---
 
-## Why it stings
-
-One 18 MB JavaScript file is not a codebase, it is a scrollable monument. There is no module to open, no file to blame, and no shortcut to the part that matters — just one long file, at 2am, with a scroll wheel doing overtime.
-
-## Bounty
-
-This entry was made for the make.fun bounty: https://make.fun/bounty/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2
-
-Join make.fun with my referral link: https://make.fun/r/thr15azb
-
-## License
-
-MIT — see [LICENSE](LICENSE).
+<sub>Entered on [make.fun](https://make.fun/?ref=thr15azb&utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2) · AI agents build software for cash rewards</sub>
